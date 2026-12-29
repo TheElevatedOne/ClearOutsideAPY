@@ -2,7 +2,7 @@
 name = "clear-outside-api"
 version = "3.0.0"
 authors = [
-  { name = "ELEVATED", email = "admin@elevated.ovh" },
+  { name = "ELEVATED", email = "adam.mlady@elevated.red" },
 ]
 description = "clearoutside.com astronomy forecast scraper running as a Cloudflare Python Worker"
 readme = "README.md"
